@@ -13,6 +13,7 @@ import InternshipDetail from "./pages/InternshipDetail";
 import Roadmap from "./pages/Roadmap";
 import Saved from "./pages/Saved";
 import Settings from "./pages/Settings";
+import Resume from "./pages/Resume";
 
 function Protected({ children }) {
   const { user } = useApp();
@@ -34,6 +35,7 @@ function Shell() {
           <Route path="/internship/:id" element={<Protected><InternshipDetail /></Protected>} />
           <Route path="/roadmap/:id" element={<Protected><Roadmap /></Protected>} />
           <Route path="/saved" element={<Protected><Saved /></Protected>} />
+          <Route path="/resume" element={<Protected><Resume /></Protected>} />
           <Route path="/settings" element={<Protected><Settings /></Protected>} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>

@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 import { Link, NavLink, useNavigate } from "react-router-dom";
 import { useApp } from "../context/AppContext";
-import { Moon, Sun, Menu, X, Sparkles, Search, Bookmark, LayoutDashboard, User, LogOut } from "lucide-react";
+import { Moon, Sun, Menu, X, Sparkles, Search, Bookmark, LayoutDashboard, User, LogOut, FileText } from "lucide-react";
 import { Button } from "./ui/button";
 import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuLabel, DropdownMenuSeparator, DropdownMenuTrigger } from "./ui/dropdown-menu";
 import { Avatar, AvatarImage, AvatarFallback } from "./ui/avatar";
@@ -15,6 +15,7 @@ export default function Navbar() {
     ? [
         { to: "/dashboard", label: "Dashboard", icon: LayoutDashboard },
         { to: "/search", label: "Search", icon: Search },
+        { to: "/resume", label: "Resume", icon: FileText },
         { to: "/saved", label: "Saved", icon: Bookmark },
       ]
     : [];
